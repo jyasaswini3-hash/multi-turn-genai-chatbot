@@ -1,0 +1,12 @@
+Retrieval Augmented Generation (RAG) is an AI technique
+that combines information retrieval with large language models.
+
+RAG retrieves relevant information from external documents
+and provides that information to an LLM to generate accurate answers.
+
+Vector databases store numerical representations of text
+called embeddings. These embeddings help retrieve semantically
+similar documents.
+
+ChromaDB is an open-source vector database that stores
+and searches embeddings efficiently.
